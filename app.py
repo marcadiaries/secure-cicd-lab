@@ -3,7 +3,7 @@ def main():
  secret = os.getenv("APP_SECRET")
  
  if secret:
- print(f"Secret loaded securely: {secret[:3]}***")
+ print(f"Secret loaded securely: {secret[:3]}***")  #this prints out the secret
  else:
  print("No secret found")
 if __name__ == "__main__":
